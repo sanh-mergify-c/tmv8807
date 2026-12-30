@@ -1,2 +1,6 @@
 queue_rules:
   - name: default
+commands_restrictions:
+  queue:
+    conditions:
+      - sender = @relv8807
